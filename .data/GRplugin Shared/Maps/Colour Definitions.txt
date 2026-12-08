@@ -1,3 +1,4 @@
+// ---------------- colours ----------------
 COLORDEF:SMR_RunwayMarkings:220:230:240
 COLORDEF:SMR_StopBar:235:30:30
 COLORDEF:SMR_StandAssigned:0:102:71
